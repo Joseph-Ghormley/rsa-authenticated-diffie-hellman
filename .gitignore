@@ -1,0 +1,20 @@
+# Generated keys and exchange values (contain private keys)
+out/
+keys_*.json
+dh_*.json
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Added by a VS Code extension, not part of this project
+.github/modernize/

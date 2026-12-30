@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 640" role="img" aria-labelledby="t d"><title id="t">Authenticated Diffie-Hellman message flow</title><desc id="d">Alice sends her signed public value. Bob verifies it and returns a signature over both public values. Alice checks her own value came back, then both hold the same key.</desc><defs><marker id="mmu" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#59636e"/></marker><marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0969da"/></marker><marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8250df"/></marker><marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a7f37"/></marker><marker id="mr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#cf222e"/></marker></defs><rect x="0.75" y="0.75" width="858.5" height="638.5" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="30" y="22" width="350" height="46" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="205" y="51" font-size="17" fill="#1f2328" text-anchor="middle" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Alice</text>
+<rect x="480" y="22" width="350" height="46" rx="8" fill="#fbefff" stroke="#8250df" stroke-width="1.5"/>
+<text x="655" y="51" font-size="17" fill="#1f2328" text-anchor="middle" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Bob</text>
+<line x1="205" y1="68" x2="205" y2="570" stroke="#d0d7de" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="655" y1="68" x2="655" y2="570" stroke="#d0d7de" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="30" y="86" width="350" height="86" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="48" y="112" font-size="13.5" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Make a public value and sign it</text>
+<text x="48" y="134" font-size="13.5" fill="#1f2328" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace">Y_A = g^X_A mod q</text>
+<text x="48" y="156" font-size="13.5" fill="#1f2328" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace">S_A = Y_A^d_A mod n_A</text>
+<line x1="205" y1="204" x2="652" y2="204" stroke="#0969da" stroke-width="2" marker-end="url(#ma)"/>
+<text x="430" y="195" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace">S_A</text>
+<rect x="480" y="222" width="350" height="130" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="498" y="248" font-size="13.5" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Recover Y_A with Alice&#x27;s public key</text>
+<text x="498" y="270" font-size="13.5" fill="#1f2328" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace">Y_A = S_A^e_A mod n_A</text>
+<text x="498" y="292" font-size="13.5" fill="#1f2328" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace">S_AB = Y_A^X_B mod q</text>
+<text x="498" y="314" font-size="13.5" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Sign both public values together</text>
+<text x="498" y="336" font-size="13.5" fill="#1f2328" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace">S_B = (Y_A || Y_B)^d_B mod n_B</text>
+<line x1="655" y1="384" x2="208" y2="384" stroke="#8250df" stroke-width="2" marker-end="url(#mb)"/>
+<text x="430" y="375" font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace">S_B</text>
+<rect x="30" y="402" width="350" height="108" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="48" y="428" font-size="13.5" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Recover both values with Bob&#x27;s public key</text>
+<text x="48" y="450" font-size="13.5" fill="#1f2328" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace">Y_A || Y_B = S_B^e_B mod n_B</text>
+<text x="48" y="472" font-size="13.5" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Is that my Y_A? If so, the reply is fresh</text>
+<text x="48" y="494" font-size="13.5" fill="#1f2328" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace">S&#x27;_AB = Y_B^X_A mod q</text>
+<rect x="30" y="570" width="800" height="46" rx="8" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="430" y="598" font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">S_AB == S&#x27;_AB: same key on both sides, never sent</text>
+</svg>
